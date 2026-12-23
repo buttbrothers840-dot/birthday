@@ -1,0 +1,14 @@
+.cake-page { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4vh; background: radial-gradient(circle at 50% 55%, #4a2152, #160a26 70%); overflow: hidden; text-align: center; }
+.cake-page h1 { margin: 0; padding: 0 16px; font: 400 clamp(46px, 13vw, 96px)/1.2 'Great Vibes', cursive; color: #ffe3ec; text-shadow: 0 0 24px #ff8fab; }
+.cake { width: 240px; display: flex; flex-direction: column; align-items: center; }
+.candles { display: flex; gap: 30px; }
+.candles span { width: 9px; height: 42px; position: relative; background: repeating-linear-gradient(45deg, #fff 0 6px, #ff8fab 6px 12px); }
+.candles i { position: absolute; left: -3px; top: -25px; width: 15px; height: 23px; border-radius: 50% 50% 45% 45%; background: #ffd166; box-shadow: 0 0 22px 8px rgba(255, 190, 80, .65); animation: flicker .35s infinite alternate; transition: opacity .4s; }
+.out .candles i { opacity: 0; }
+.tier { height: 62px; border-radius: 14px 14px 6px 6px; background: linear-gradient(#fff4f7 0 28%, #ff9fba 28%); }
+.top { width: 160px; } .base { width: 220px; }
+.plate { width: 240px; height: 10px; border-radius: 10px; background: #e9d8ff; }
+.cake-page button { min-height: 48px; padding: 0 28px; border: 0; border-radius: 30px; background: #ffe3ec; color: #4a2152; font: 600 17px Manrope, sans-serif; cursor: pointer; }
+.cake-page b { position: absolute; top: -12px; width: 8px; height: 13px; animation: fall 1.6s linear forwards; }
+@keyframes flicker { to { transform: scale(.88, 1.1) rotate(3deg); } }
+@keyframes fall { to { transform: translateY(105vh) rotate(720deg); } }
